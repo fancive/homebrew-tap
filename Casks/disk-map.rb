@@ -1,13 +1,15 @@
 cask "disk-map" do
-  version "0.2.1"
-  sha256 "6bd6d5714f1b98234b1adb072fe9ca85816b5ce2a051078669f612fad37a5d03"
+  arch arm: "arm64", intel: "x64"
 
-  url "https://github.com/fancive/disk-map/releases/download/v#{version}/Disk-Map-v#{version}-macos-arm64.app.zip"
+  version "0.3.0"
+  sha256 arm:   "e25f277e5d3edfc3e563ba76293a1d20ce39a4ec22d7ed5ae2c9bec5bcdc443b",
+         intel: "c9c3429520fecc21d5a88bd5c03ce242cf977e4c7275c4ecd6dade248a3e0755"
+
+  url "https://github.com/fancive/disk-map/releases/download/v#{version}/Disk-Map-v#{version}-macos-#{arch}.app.zip"
   name "Disk Map"
   desc "Fast macOS disk space map with full and FSEvents incremental scanning"
   homepage "https://github.com/fancive/disk-map"
 
-  depends_on arch: :arm64
   depends_on macos: ">= :monterey"
 
   app "Disk Map.app"
@@ -19,7 +21,7 @@ cask "disk-map" do
   ]
 
   caveats <<~EOS
-    This release is currently unsigned. If macOS blocks opening it, run:
+    This build is currently unsigned. If macOS reports it cannot be opened, run:
       xattr -cr "/Applications/Disk Map.app"
   EOS
 end
