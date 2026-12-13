@@ -6,6 +6,7 @@ Homebrew tap for [Panelet](https://github.com/fancive/panelet) and [Disk Map](ht
 
 ```bash
 # Panelet · macOS 15+
+brew trust --cask fancive/tap/panelet
 brew install --cask fancive/tap/panelet
 
 # Disk Map

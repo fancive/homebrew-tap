@@ -7,7 +7,7 @@ cask "panelet" do
   desc "Menu bar window manager with keyboard snapping and custom layouts"
   homepage "https://github.com/fancive/panelet"
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Panelet.app"
 
