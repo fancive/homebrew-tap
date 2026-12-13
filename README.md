@@ -1,11 +1,14 @@
 # fancive/homebrew-tap
 
-Homebrew tap for [Disk Map](https://github.com/fancive/disk-map).
+Homebrew tap for [Panelet](https://github.com/fancive/panelet) and [Disk Map](https://github.com/fancive/disk-map).
 
 ## Install
 
 ```bash
-# Desktop macOS App
+# Panelet · macOS 15+
+brew install --cask fancive/tap/panelet
+
+# Disk Map
 brew install --cask fancive/tap/disk-map
 
 # Standalone CLI
